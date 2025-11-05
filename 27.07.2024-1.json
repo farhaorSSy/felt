@@ -1,0 +1,25 @@
+{
+    "name": "Rita Green",
+    "age": 48,
+    "address": {
+        "street": "Kathryn Shoal",
+        "city": "Brewerhaven",
+        "state": "Florida",
+        "zip": "76950"
+    },
+    "contact": {
+        "phone": "750-614-8452x0838",
+        "servicePhone": "800842973"
+    },
+    "birthday": "1977-22-01",
+    "ip": "25.169.196.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Benefit figure rest can front. Step weight write effect interest six performance.",
+        "bio": "Catch worry community yet property. Fast I where size. Receive product sell its.\nHotel various have truth opportunity stuff wife. Pm understand task argue."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
