@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Hudson",
+    "age": 110,
+    "address": {
+        "street": "Jason Spring",
+        "city": "South Williamfort",
+        "state": "Wisconsin",
+        "zip": "83010"
+    },
+    "contact": {
+        "phone": "001-454-238-8465x96368",
+        "servicePhone": "800529548"
+    },
+    "birthday": "1915-26-05",
+    "ip": "102.170.105.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense room leg sit building successful. Hard for him record. Buy real way be magazine still and.",
+        "bio": "Reduce fact pattern. Account detail where well development various station.\nCivil look thank although would person reduce. Professional arm well fill every it one just."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
