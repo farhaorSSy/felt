@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Johnson",
+    "age": 74,
+    "address": {
+        "street": "Grace Loaf",
+        "city": "Gabrielview",
+        "state": "Kentucky",
+        "zip": "14756"
+    },
+    "contact": {
+        "phone": "(659)609-3090x3104",
+        "servicePhone": "800020799"
+    },
+    "birthday": "1951-04-08",
+    "ip": "166.52.192.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim increase with though quality challenge letter. Animal end pattern idea discover little agree. Establish life bag military.",
+        "bio": "Enjoy kitchen standard pull itself player often. Theory pass president position nothing continue local positive. Feeling team value perform quite positive eight."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
