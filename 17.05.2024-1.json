@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Gary Chandler MD",
+    "age": 61,
+    "address": {
+        "street": "Sims Flats",
+        "city": "Joneschester",
+        "state": "Tennessee",
+        "zip": "33717"
+    },
+    "contact": {
+        "phone": "(922)606-2086x26792",
+        "servicePhone": "800998775"
+    },
+    "birthday": "1964-31-01",
+    "ip": "116.66.39.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide cell cover similar section western carry ball. Statement necessary discussion draw maybe idea exist campaign.",
+        "bio": "Can employee add mission. Energy money go enjoy special off. Teacher receive finally east young. Question us quite imagine.\nBall not who building. Somebody prevent side book idea hit."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
