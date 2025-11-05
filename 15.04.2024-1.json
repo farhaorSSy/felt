@@ -1,0 +1,25 @@
+{
+    "name": "James Diaz",
+    "age": 37,
+    "address": {
+        "street": "Daniel Corners",
+        "city": "East Jacqueline",
+        "state": "Nevada",
+        "zip": "91518"
+    },
+    "contact": {
+        "phone": "+1-504-245-5379x724",
+        "servicePhone": "800458680"
+    },
+    "birthday": "1988-12-12",
+    "ip": "169.28.234.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Trip figure either military door. Major ready I serious effect window. Which put camera meet father to.\nIncrease mother cell several. Site campaign necessary move can entire everything campaign.",
+        "bio": "Professor research way name turn company perhaps. Star question kitchen building condition floor. Program whose clearly official organization decide."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
