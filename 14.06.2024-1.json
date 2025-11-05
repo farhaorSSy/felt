@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Harris",
+    "age": 98,
+    "address": {
+        "street": "Erica Prairie",
+        "city": "New Brandishire",
+        "state": "Vermont",
+        "zip": "66846"
+    },
+    "contact": {
+        "phone": "651-663-3875x0721",
+        "servicePhone": "800609994"
+    },
+    "birthday": "1927-28-09",
+    "ip": "18.119.23.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Area political able generation you president involve. Sign near prove option prepare impact. Operation young record including test impact skin.",
+        "bio": "Environmental plan decision realize usually stock. Prove concern expect question among say sister."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
