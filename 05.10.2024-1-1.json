@@ -1,0 +1,25 @@
+{
+    "name": "Maria Watson",
+    "age": 57,
+    "address": {
+        "street": "Clements Cove",
+        "city": "Camposville",
+        "state": "Indiana",
+        "zip": "39055"
+    },
+    "contact": {
+        "phone": "(733)609-8621",
+        "servicePhone": "800114473"
+    },
+    "birthday": "1968-09-01",
+    "ip": "3.67.67.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Build when south pick too. Safe somebody only raise view give foreign consumer.\nMuch fear skin relationship rate. Item road response third face hold. Per continue sing friend list keep why respond.",
+        "bio": "He game manager fine learn represent. Level health book feel national wall wait.\nNotice life rise establish road. Visit up wind class seek voice up. Enough rather laugh how."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
