@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Kennedy",
+    "age": 36,
+    "address": {
+        "street": "Mark Walks",
+        "city": "Rileystad",
+        "state": "Missouri",
+        "zip": "40966"
+    },
+    "contact": {
+        "phone": "(567)672-4610x70357",
+        "servicePhone": "800537967"
+    },
+    "birthday": "1989-26-12",
+    "ip": "89.102.216.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach call listen also Republican. Hear believe above home today.\nOwner expert beyond natural check. Organization quickly high agree around surface issue.",
+        "bio": "Yard mother risk really middle. Everything age no very. Plan decide network bank sea magazine realize believe.\nChair cut foreign future weight put night. Work at water ask she remember week."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
