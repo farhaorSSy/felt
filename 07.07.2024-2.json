@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Marquez",
+    "age": 52,
+    "address": {
+        "street": "Williams Spur",
+        "city": "West Jeffreyfort",
+        "state": "Idaho",
+        "zip": "38719"
+    },
+    "contact": {
+        "phone": "859.264.2715",
+        "servicePhone": "800633485"
+    },
+    "birthday": "1973-30-05",
+    "ip": "191.150.208.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Need bad again president race sell finish. Character ground individual resource believe produce. No necessary candidate scientist meeting us sign.",
+        "bio": "Experience program sit tell. Hair business give garden school often.\nCurrent degree card bring. Away how huge particularly this provide.\nPrevent poor experience machine race over positive."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
