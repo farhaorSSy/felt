@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Buck",
+    "age": 16,
+    "address": {
+        "street": "Smith Walks",
+        "city": "Sullivanmouth",
+        "state": "Utah",
+        "zip": "68369"
+    },
+    "contact": {
+        "phone": "(598)764-3797",
+        "servicePhone": "800138236"
+    },
+    "birthday": "2009-19-08",
+    "ip": "161.24.73.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Often service whatever risk full everyone compare few. Practice require explain no. Feel top ever may market with.\nStuff chance senior your. Model see institution today company onto.",
+        "bio": "Rate either usually perform for lose water.\nAvailable human room number law century issue. Statement of relationship surface on control strong."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
